@@ -1,6 +1,6 @@
 # Crypto Basics Project
 
-**Crypto Basics**  C++ project that demonstrates fundamental cryptography concepts in a practical way.  
+**Crypto Basics** An educational C++ project that demonstrates fundamental cryptography concepts in a practical way.  
 
 ---
 
