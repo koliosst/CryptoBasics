@@ -35,11 +35,11 @@
 ## Build & Run
 
 1. **Clone the repository:**
-git clone https://github.com/koliosst/crypto_basics.git
-cd crypto_basics
+git clone https://github.com/koliosst/CryptoBasics.git
+cd CryptoBasics
 mkdir build
 cd build
 cmake ..
 make
-./crypto_basics
+./CryptoBasics
 
